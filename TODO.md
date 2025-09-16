@@ -1,0 +1,8 @@
+- [x] Update CSS variables in :root for futuristic colors (dark background, neon accent)
+- [x] Change navbar styles to use new colors and add scrolled class for transparency
+- [x] Add scroll event listener in script.js to toggle scrolled class on navbar
+- [x] Update mobile navbar background to match new colors
+- [x] Add smooth transition to navbar for background changes
+- [x] Update .project-card styles for futuristic look
+- [x] Update .contact section styles
+- [x] Change .contact h2 color
